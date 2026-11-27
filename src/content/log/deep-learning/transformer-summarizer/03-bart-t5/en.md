@@ -11,21 +11,6 @@ I originally wanted to write one post covering the Transformer, BART and T5. Whe
 
 Having built one, I had two questions. If the architecture is the same, why not just train the model I built? And on the same skeleton, what did BART and T5 choose differently? At the end I fine-tuned KoBART myself to check the answer.
 
-## What the two earlier posts built
-
-So you can follow along without the earlier posts, here's only what's needed.
-
-Picture a reporter writing a summary. The reporter keeps the article spread out on the desk and writes the summary one word at a time from the start. So I chose an encoder+decoder architecture: an encoder that sees the article in both directions reads it, and a decoder that sees only what came before writes the summary. Attention appears in three places: article to article (①), summary to summary (②), and summary to article, the cross-attention (③).
-
-Assembled in PyTorch, this is the Summarizer. It adds a learned position table to the token embeddings, passes through `nn.Transformer`, and ends with an `lm_head` that scores every vocabulary word. Training uses teacher forcing. The decoder input is the target shifted by one, and each position predicts the next token.
-
-| Position | 0 | 1 | 2 | 3 |
-| --- | --- | --- | --- | --- |
-| Decoder input | `<s>` | gov | budget | hike |
-| Target | gov | budget | hike | `</s>` |
-
-Grading uses cross-entropy, and PAD positions are left out with `ignore_index`. The `</s>` at the end of the target teaches the model to stop. Generation starts from `<s>`, picks and appends the next token one at a time, and stops when `</s>` comes out.
-
 ## Why not just train it from scratch?
 
 The Summarizer starts from random weights. That leaves far too much to learn from a few thousand (article, summary) pairs: word meanings, grammar, and what matters in an article. **It has to learn the language and the summarizing task at the same time, from little data.**
@@ -142,7 +127,7 @@ With normalization in front, as in T5, the input x is added through to the next 
 
 Does keeping the skeleton and only switching the starting point to pretrained weights really help? I checked with KoBART (`gogamza/kobart-base-v2`).
 
-I kept the experiment small. From the news-article summarization data we got for a course assignment, I trained on 3,000 examples for just 1 epoch and graded summaries of 100 validation articles. On a Mac Studio (MPS), 375 steps took about 100 seconds.
+I kept the experiment small. From the news-article summarization data we got for a course assignment, I trained on 3,000 examples for just 1 epoch and graded summaries of 100 validation articles. 375 steps took about 100 seconds.
 
 The config files matched the table above. KoBART uses GELU and a learned position table; mT5 uses GEGLU and 32 distance buckets. The decoder start token was `</s>` (id 1) for KoBART and `<pad>` (id 0) for mT5.
 
