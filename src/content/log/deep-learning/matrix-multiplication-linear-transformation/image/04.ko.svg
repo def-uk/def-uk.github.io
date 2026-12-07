@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect width="720" height="390" fill="#ffffff"/>
+<!-- 단가표 -->
+<text x="100" y="56" font-size="14" fill="#2b2b2b" text-anchor="middle" font-weight="bold">단가표 (원)</text>
+<rect x="30" y="70" width="140" height="68" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="100" y1="70" x2="100" y2="138" stroke="#cfcfcf"/>
+<line x1="30" y1="104" x2="170" y2="104" stroke="#cfcfcf"/>
+<rect x="30" y="70" width="140" height="34" fill="#f3f3f3"/>
+<rect x="30" y="70" width="140" height="68" fill="none" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="100" y1="70" x2="100" y2="138" stroke="#cfcfcf"/>
+<text x="65" y="92" font-size="13" fill="#777777" text-anchor="middle">밥</text>
+<text x="135" y="92" font-size="13" fill="#777777" text-anchor="middle">계란</text>
+<text x="65" y="127" font-size="16" fill="#2b2b2b" text-anchor="middle">500</text>
+<text x="135" y="127" font-size="16" fill="#2b2b2b" text-anchor="middle">300</text>
+<text x="192" y="128" font-size="20" fill="#777777" text-anchor="middle">×</text>
+<!-- 레시피 표 -->
+<text x="330" y="56" font-size="14" fill="#2b2b2b" text-anchor="middle" font-weight="bold">레시피 표</text>
+<rect x="265" y="70" width="90" height="102" fill="#2f6fdf" fill-opacity="0.10"/>
+<rect x="355" y="70" width="90" height="102" fill="#e07a2f" fill-opacity="0.10"/>
+<rect x="215" y="70" width="230" height="102" fill="none" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="265" y1="70" x2="265" y2="172" stroke="#cfcfcf"/>
+<line x1="355" y1="70" x2="355" y2="172" stroke="#cfcfcf"/>
+<line x1="215" y1="104" x2="445" y2="104" stroke="#cfcfcf"/>
+<line x1="215" y1="138" x2="445" y2="138" stroke="#cfcfcf"/>
+<text x="310" y="92" font-size="13" fill="#2f6fdf" text-anchor="middle">김밥</text>
+<text x="400" y="92" font-size="13" fill="#e07a2f" text-anchor="middle">오므라이스</text>
+<text x="240" y="126" font-size="13" fill="#777777" text-anchor="middle">밥</text>
+<text x="240" y="160" font-size="13" fill="#777777" text-anchor="middle">계란</text>
+<text x="310" y="127" font-size="16" fill="#2b2b2b" text-anchor="middle">1</text>
+<text x="310" y="161" font-size="16" fill="#2b2b2b" text-anchor="middle">1</text>
+<text x="400" y="127" font-size="16" fill="#2b2b2b" text-anchor="middle">1</text>
+<text x="400" y="161" font-size="16" fill="#2b2b2b" text-anchor="middle">3</text>
+<text x="467" y="128" font-size="20" fill="#777777" text-anchor="middle">=</text>
+<!-- 원가표 -->
+<text x="590" y="56" font-size="14" fill="#2b2b2b" text-anchor="middle" font-weight="bold">원가표 (원)</text>
+<rect x="490" y="70" width="100" height="68" fill="#2f6fdf" fill-opacity="0.10"/>
+<rect x="590" y="70" width="100" height="68" fill="#e07a2f" fill-opacity="0.10"/>
+<rect x="490" y="70" width="200" height="68" fill="none" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="590" y1="70" x2="590" y2="138" stroke="#cfcfcf"/>
+<line x1="490" y1="104" x2="690" y2="104" stroke="#cfcfcf"/>
+<text x="540" y="92" font-size="13" fill="#2f6fdf" text-anchor="middle">김밥 한 줄</text>
+<text x="640" y="92" font-size="13" fill="#e07a2f" text-anchor="middle">오므라이스 하나</text>
+<text x="540" y="128" font-size="17" fill="#2f6fdf" text-anchor="middle" font-weight="bold">800</text>
+<text x="640" y="128" font-size="17" fill="#e07a2f" text-anchor="middle" font-weight="bold">1,400</text>
+<text x="540" y="160" font-size="12" fill="#2f6fdf" text-anchor="middle">500×1 + 300×1</text>
+<text x="640" y="160" font-size="12" fill="#e07a2f" text-anchor="middle">500×1 + 300×3</text>
+<!-- 구분선 -->
+<line x1="30" y1="205" x2="690" y2="205" stroke="#dedede" stroke-dasharray="4 4"/>
+<!-- 아래: 주문 적용 -->
+<text x="30" y="240" font-size="14" fill="#777777" font-weight="bold">주문이 들어오면 원가표에 곱하기만 하면 된다</text>
+<text x="30" y="276" font-size="14" fill="#2b2b2b">주문: 김밥 3줄, 오므라이스 2개</text>
+<text x="30" y="314" font-size="18" fill="#2b2b2b"><tspan fill="#2f6fdf" font-weight="bold">800</tspan> × 3  +  <tspan fill="#e07a2f" font-weight="bold">1,400</tspan> × 2  =  <tspan font-weight="bold">5,200원</tspan></text>
+<text x="30" y="356" font-size="13" fill="#777777">재료를 거쳐 계산해도 같다:  밥 5공기 × 500 + 계란 9개 × 300 = 5,200원</text>
+</svg>

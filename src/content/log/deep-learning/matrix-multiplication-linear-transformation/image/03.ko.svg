@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 385" width="720" height="385" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs><marker id="mB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="mO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e07a2f"/></marker></defs>
+<rect width="720" height="385" fill="#ffffff"/>
+<g stroke="#f3f3f3">
+<line x1="110" y1="330" x2="110" y2="70"/>
+<line x1="130" y1="330" x2="130" y2="70"/>
+<line x1="150" y1="330" x2="150" y2="70"/>
+<line x1="170" y1="330" x2="170" y2="70"/>
+<line x1="190" y1="330" x2="190" y2="70"/>
+<line x1="210" y1="330" x2="210" y2="70"/>
+<line x1="230" y1="330" x2="230" y2="70"/>
+<line x1="250" y1="330" x2="250" y2="70"/>
+<line x1="110" y1="330" x2="250" y2="330"/>
+<line x1="110" y1="310" x2="250" y2="310"/>
+<line x1="110" y1="290" x2="250" y2="290"/>
+<line x1="110" y1="270" x2="250" y2="270"/>
+<line x1="110" y1="250" x2="250" y2="250"/>
+<line x1="110" y1="230" x2="250" y2="230"/>
+<line x1="110" y1="210" x2="250" y2="210"/>
+<line x1="110" y1="190" x2="250" y2="190"/>
+<line x1="110" y1="170" x2="250" y2="170"/>
+<line x1="110" y1="150" x2="250" y2="150"/>
+<line x1="110" y1="130" x2="250" y2="130"/>
+<line x1="110" y1="110" x2="250" y2="110"/>
+<line x1="110" y1="90" x2="250" y2="90"/>
+<line x1="110" y1="70" x2="250" y2="70"/>
+</g><g font-size="10" fill="#777777">
+<text x="110" y="346" text-anchor="middle">0</text>
+<text x="130" y="346" text-anchor="middle">1</text>
+<text x="150" y="346" text-anchor="middle">2</text>
+<text x="170" y="346" text-anchor="middle">3</text>
+<text x="190" y="346" text-anchor="middle">4</text>
+<text x="210" y="346" text-anchor="middle">5</text>
+<text x="230" y="346" text-anchor="middle">6</text>
+<text x="250" y="346" text-anchor="middle">7</text>
+<text x="102" y="334" text-anchor="end">0</text>
+<text x="102" y="294" text-anchor="end">2</text>
+<text x="102" y="254" text-anchor="end">4</text>
+<text x="102" y="214" text-anchor="end">6</text>
+<text x="102" y="174" text-anchor="end">8</text>
+<text x="102" y="134" text-anchor="end">10</text>
+<text x="102" y="94" text-anchor="end">12</text>
+</g>
+<line x1="110" y1="330" x2="260" y2="330" stroke="#777777" stroke-width="1.2"/>
+<line x1="110" y1="330" x2="110" y2="62" stroke="#777777" stroke-width="1.2"/>
+<g stroke="#d6d6d6" stroke-dasharray="3 3">
+<line x1="110" y1="330" x2="110" y2="270"/>
+<line x1="110" y1="330" x2="170" y2="330"/>
+<line x1="130" y1="330" x2="130" y2="270"/>
+<line x1="110" y1="310" x2="170" y2="310"/>
+<line x1="150" y1="330" x2="150" y2="270"/>
+<line x1="110" y1="290" x2="170" y2="290"/>
+<line x1="170" y1="330" x2="170" y2="270"/>
+<line x1="110" y1="270" x2="170" y2="270"/>
+</g>
+<line x1="350" y1="352" x2="376" y2="352" stroke="#c8c8c8" stroke-dasharray="3 3" stroke-width="1.5"/><text x="384" y="356" font-size="12" fill="#777777">회색 점선: 움직이기 전 격자</text>
+<style>.still{display:none}@media (prefers-reduced-motion: reduce){.anim{display:none}.still{display:inline}}</style>
+<g class="anim">
+<line x1="110" y1="330" x2="110" y2="270" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="x2" values="110;110;170;170;110" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="270;270;150;150;270" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="110" y1="330" x2="170" y2="330" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="y2" values="330;330;270;270;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="130" y1="330" x2="130" y2="270" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="y1" values="330;330;310;310;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="130;130;190;190;130" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="270;270;250;250;130;130;270" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="110" y1="310" x2="170" y2="310" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="x1" values="110;110;130;130;110" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y1" values="310;310;270;270;310" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="170;170;190;190;170" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="310;310;250;250;210;210;310" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="150" y1="330" x2="150" y2="270" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="y1" values="330;330;290;290;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="150;150;210;210;150" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="270;270;230;230;110;110;270" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="110" y1="290" x2="170" y2="290" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="x1" values="110;110;150;150;110" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y1" values="290;290;210;210;290" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="170;170;210;210;170" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="290;290;230;230;150;150;290" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="170" y1="330" x2="170" y2="270" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="y1" values="330;330;270;270;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="170;170;230;230;170" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="270;270;210;210;90;90;270" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="110" y1="270" x2="170" y2="270" stroke="#9db5ea" stroke-width="1.3" ><animate attributeName="x1" values="110;110;170;170;110" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y1" values="270;270;150;150;270" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="170;170;230;230;170" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="270;270;210;210;90;90;270" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="110" y1="330" x2="130" y2="330" opacity="0" stroke="#2f6fdf" stroke-width="3" stroke-dasharray="6 3"><animate attributeName="y2" values="330;330;310;310;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.03;0.06;0.95;0.98;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="130" y1="330" x2="150" y2="330" opacity="0" stroke="#2f6fdf" stroke-width="3" stroke-dasharray="6 3"><animate attributeName="y1" values="330;330;310;310;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="330;330;290;290;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.07;0.1;0.95;0.98;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="150" y1="330" x2="170" y2="330" opacity="0" stroke="#2f6fdf" stroke-width="3" stroke-dasharray="6 3"><animate attributeName="y1" values="330;330;290;290;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="330;330;270;270;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.11;0.14;0.95;0.98;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="170" y1="330" x2="170" y2="310" opacity="0" stroke="#e07a2f" stroke-width="3" stroke-dasharray="6 3"><animate attributeName="y1" values="330;330;270;270;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="170;170;190;190;170" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="310;310;250;250;210;210;310" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.15;0.18;0.95;0.98;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="170" y1="310" x2="170" y2="290" opacity="0" stroke="#e07a2f" stroke-width="3" stroke-dasharray="6 3"><animate attributeName="x1" values="170;170;190;190;170" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y1" values="310;310;250;250;210;210;310" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="x2" values="170;170;210;210;170" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="290;290;230;230;150;150;290" keyTimes="0;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.19;0.22;0.95;0.98;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="110" y1="330" x2="130" y2="330" stroke="#2f6fdf" stroke-width="3.4" marker-end="url(#mB)"><animate attributeName="y2" values="330;330;310;310;330" keyTimes="0;0.27;0.4;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<line x1="110" y1="330" x2="110" y2="310" stroke="#e07a2f" stroke-width="3.4" marker-end="url(#mO)"><animate attributeName="x2" values="110;110;130;130;110" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="y2" values="310;310;270;270;310" keyTimes="0;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/></line>
+<circle cx="110" cy="330" opacity="1" r="5.5" fill="#2b2b2b"><animate attributeName="cx" values="110;110;130;130;150;150;170;170;210;210;170" keyTimes="0;0.03;0.06;0.07;0.1;0.11;0.14;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="cy" values="330;330;310;310;290;290;230;230;150;150;290" keyTimes="0;0.15;0.18;0.19;0.22;0.27;0.4;0.45;0.58;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.95;0.98;1" dur="16s" repeatCount="indefinite"/></circle>
+<circle cx="110" cy="330" opacity="0" r="7" fill="none" stroke="#2b2b2b" stroke-width="2"><animate attributeName="cx" values="110;110;130;130;150;150;170;170;190;190;210;210;170" keyTimes="0;0.63;0.66;0.67;0.7;0.71;0.74;0.75;0.78;0.79;0.82;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="cy" values="330;330;310;310;290;290;270;270;210;210;150;150;290" keyTimes="0;0.63;0.66;0.67;0.7;0.71;0.74;0.75;0.78;0.79;0.82;0.95;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.62;0.63;0.92;0.95;1" dur="16s" repeatCount="indefinite"/></circle>
+<text opacity="1" x="180" y="30" font-size="15" fill="#2b2b2b" text-anchor="middle" font-weight="bold"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.27;0.3;0.97;1" dur="16s" repeatCount="indefinite"/>주문 평면</text>
+<text opacity="0" x="180" y="30" font-size="15" fill="#2b2b2b" text-anchor="middle" font-weight="bold"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.58;0.61;0.95;0.98;1" dur="16s" repeatCount="indefinite"/>재료 평면</text>
+<text opacity="0" x="180" y="30" font-size="15" fill="#777777" text-anchor="middle" font-weight="bold"><animate attributeName="opacity" values="0;0;0.67;1;1;0;0" keyTimes="0;0.28;0.3;0.4;0.58;0.6;1" dur="16s" repeatCount="indefinite"/>레시피 표를 곱하는 중</text>
+<text opacity="1" x="180" y="366" font-size="12" fill="#777777" text-anchor="middle"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.27;0.3;0.97;1" dur="16s" repeatCount="indefinite"/>김밥 (줄)</text>
+<text opacity="0" x="180" y="366" font-size="12" fill="#777777" text-anchor="middle"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.58;0.61;0.95;0.98;1" dur="16s" repeatCount="indefinite"/>밥 (공기)</text>
+<text opacity="1" x="76" y="200" font-size="12" fill="#777777" text-anchor="middle" transform="rotate(-90 76 200)"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.27;0.3;0.97;1" dur="16s" repeatCount="indefinite"/>오므라이스 (개)</text>
+<text opacity="0" x="76" y="200" font-size="12" fill="#777777" text-anchor="middle" transform="rotate(-90 76 200)"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.58;0.61;0.95;0.98;1" dur="16s" repeatCount="indefinite"/>계란 (개)</text>
+<text opacity="0" x="178" y="282" font-size="13" fill="#2b2b2b"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.22;0.23;0.26;0.27;1" dur="16s" repeatCount="indefinite"/>(3, 2)</text>
+<text opacity="0" x="218" y="146" font-size="13" fill="#2b2b2b"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.82;0.83;0.92;0.95;1" dur="16s" repeatCount="indefinite"/>(5, 9)</text>
+<text opacity="1" x="350" y="70" font-size="14"><animate attributeName="opacity" values="1;1;0.25;0.25;1" keyTimes="0;0.26;0.27;0.97;1" dur="16s" repeatCount="indefinite"/><tspan x="350" dy="0" fill="#2b2b2b" font-weight="bold">1. 주문 (3, 2)는</tspan><tspan x="350" dy="22" fill="#777777">김밥 쪽으로 3칸, 오므라이스 쪽으로 2칸</tspan></text>
+<text opacity="0.25" x="350" y="136" font-size="14"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25;0.25" keyTimes="0;0.26;0.27;0.44;0.45;1" dur="16s" repeatCount="indefinite"/><tspan x="350" dy="0" fill="#2f6fdf" font-weight="bold">2. 김밥 한 줄: (1, 0) → (1, 1)</tspan><tspan x="350" dy="22" fill="#777777">밥과 계란을 같이 쓰니까 대각선으로 눕는다</tspan></text>
+<text opacity="0.25" x="350" y="202" font-size="14"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25;0.25" keyTimes="0;0.44;0.45;0.61;0.62;1" dur="16s" repeatCount="indefinite"/><tspan x="350" dy="0" fill="#e07a2f" font-weight="bold">3. 오므라이스 하나: (0, 1) → (1, 3)</tspan><tspan x="350" dy="22" fill="#777777">계란을 많이 쓰니까 가파르게 선다</tspan></text>
+<text opacity="0.25" x="350" y="268" font-size="14"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25;0.25" keyTimes="0;0.61;0.62;0.95;0.97;1" dur="16s" repeatCount="indefinite"/><tspan x="350" dy="0" fill="#2b2b2b" font-weight="bold">4. 같은 걸음을 새 격자에서</tspan><tspan x="350" dy="22" fill="#777777">파랑 3번 → 주황 2번 = (5, 9)</tspan></text>
+</g>
+<g class="still">
+<line x1="110.00" y1="330.00" x2="170.00" y2="150.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="110.00" y1="330.00" x2="170.00" y2="270.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="130.00" y1="310.00" x2="190.00" y2="130.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="130.00" y1="270.00" x2="190.00" y2="210.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="150.00" y1="290.00" x2="210.00" y2="110.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="150.00" y1="210.00" x2="210.00" y2="150.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="170.00" y1="270.00" x2="230.00" y2="90.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="170.00" y1="150.00" x2="230.00" y2="90.00" stroke="#9db5ea" stroke-width="1.3" ></line>
+<line x1="110.00" y1="330.00" x2="130.00" y2="310.00" opacity="1.00" stroke="#2f6fdf" stroke-width="3" stroke-dasharray="6 3"></line>
+<line x1="130.00" y1="310.00" x2="150.00" y2="290.00" opacity="1.00" stroke="#2f6fdf" stroke-width="3" stroke-dasharray="6 3"></line>
+<line x1="150.00" y1="290.00" x2="170.00" y2="270.00" opacity="1.00" stroke="#2f6fdf" stroke-width="3" stroke-dasharray="6 3"></line>
+<line x1="170.00" y1="270.00" x2="190.00" y2="210.00" opacity="1.00" stroke="#e07a2f" stroke-width="3" stroke-dasharray="6 3"></line>
+<line x1="190.00" y1="210.00" x2="210.00" y2="150.00" opacity="1.00" stroke="#e07a2f" stroke-width="3" stroke-dasharray="6 3"></line>
+<line x1="110.00" y1="330.00" x2="130.00" y2="310.00" stroke="#2f6fdf" stroke-width="3.4" marker-end="url(#mB)"></line>
+<line x1="110.00" y1="330.00" x2="130.00" y2="270.00" stroke="#e07a2f" stroke-width="3.4" marker-end="url(#mO)"></line>
+<circle cx="210.00" cy="150.00" opacity="1.00" r="5.5" fill="#2b2b2b"></circle>
+<circle cx="210.00" cy="150.00" opacity="1.00" r="7" fill="none" stroke="#2b2b2b" stroke-width="2"></circle>
+<text opacity="0.00" x="180" y="30" font-size="15" fill="#2b2b2b" text-anchor="middle" font-weight="bold">주문 평면</text>
+<text opacity="1.00" x="180" y="30" font-size="15" fill="#2b2b2b" text-anchor="middle" font-weight="bold">재료 평면</text>
+<text opacity="0.00" x="180" y="30" font-size="15" fill="#777777" text-anchor="middle" font-weight="bold">레시피 표를 곱하는 중</text>
+<text opacity="0.00" x="180" y="366" font-size="12" fill="#777777" text-anchor="middle">김밥 (줄)</text>
+<text opacity="1.00" x="180" y="366" font-size="12" fill="#777777" text-anchor="middle">밥 (공기)</text>
+<text opacity="0.00" x="76" y="200" font-size="12" fill="#777777" text-anchor="middle" transform="rotate(-90 76 200)">오므라이스 (개)</text>
+<text opacity="1.00" x="76" y="200" font-size="12" fill="#777777" text-anchor="middle" transform="rotate(-90 76 200)">계란 (개)</text>
+<text opacity="0.00" x="178" y="282" font-size="13" fill="#2b2b2b">(3, 2)</text>
+<text opacity="1.00" x="218" y="146" font-size="13" fill="#2b2b2b">(5, 9)</text>
+<text opacity="0.25" x="350" y="70" font-size="14"><tspan x="350" dy="0" fill="#2b2b2b" font-weight="bold">1. 주문 (3, 2)는</tspan><tspan x="350" dy="22" fill="#777777">김밥 쪽으로 3칸, 오므라이스 쪽으로 2칸</tspan></text>
+<text opacity="0.25" x="350" y="136" font-size="14"><tspan x="350" dy="0" fill="#2f6fdf" font-weight="bold">2. 김밥 한 줄: (1, 0) → (1, 1)</tspan><tspan x="350" dy="22" fill="#777777">밥과 계란을 같이 쓰니까 대각선으로 눕는다</tspan></text>
+<text opacity="0.25" x="350" y="202" font-size="14"><tspan x="350" dy="0" fill="#e07a2f" font-weight="bold">3. 오므라이스 하나: (0, 1) → (1, 3)</tspan><tspan x="350" dy="22" fill="#777777">계란을 많이 쓰니까 가파르게 선다</tspan></text>
+<text opacity="1.00" x="350" y="268" font-size="14"><tspan x="350" dy="0" fill="#2b2b2b" font-weight="bold">4. 같은 걸음을 새 격자에서</tspan><tspan x="350" dy="22" fill="#777777">파랑 3번 → 주황 2번 = (5, 9)</tspan></text>
+</g>
+</svg>

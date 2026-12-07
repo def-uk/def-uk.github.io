@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e07a2f"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#777777"/></marker><marker id="sB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="sO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e07a2f"/></marker></defs>
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="180" y="34" font-size="16" fill="#2b2b2b" text-anchor="middle" font-weight="bold">Read by rows</text>
+<text x="540" y="34" font-size="16" fill="#2b2b2b" text-anchor="middle" font-weight="bold">Read by columns</text>
+<line x1="360.0" y1="20.0" x2="360.0" y2="280.0" stroke="#dedede" stroke-width="1" />
+<text x="180" y="78" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">Gimbap</text>
+<text x="260" y="78" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">Omurice</text>
+<rect x="130" y="90" width="190" height="32" rx="6" fill="#2f6fdf" fill-opacity="0.10" stroke="#2f6fdf"/>
+<text x="90" y="112" font-size="14" fill="#2b2b2b" text-anchor="middle" font-weight="normal">Rice</text>
+<text x="180" y="112" font-size="16" fill="#2b2b2b" text-anchor="middle" font-weight="normal">1</text>
+<text x="260" y="112" font-size="16" fill="#2b2b2b" text-anchor="middle" font-weight="normal">1</text>
+<rect x="130" y="126" width="190" height="32" rx="6" fill="#e07a2f" fill-opacity="0.10" stroke="#e07a2f"/>
+<text x="90" y="148" font-size="14" fill="#2b2b2b" text-anchor="middle" font-weight="normal">Eggs</text>
+<text x="180" y="148" font-size="16" fill="#2b2b2b" text-anchor="middle" font-weight="normal">1</text>
+<text x="260" y="148" font-size="16" fill="#2b2b2b" text-anchor="middle" font-weight="normal">3</text>
+<text x="180" y="192" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">Order: 3 gimbap, 2 omurice</text>
+<text x="180" y="234" font-size="15" fill="#2f6fdf" text-anchor="middle" font-weight="normal">Rice = 1×3 + 1×2 = 5 bowls</text>
+<text x="180" y="266" font-size="15" fill="#e07a2f" text-anchor="middle" font-weight="normal">Eggs = 1×3 + 3×2 = 9</text>
+<text x="400" y="138" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="normal">3 ×</text>
+<path d="M444,100 L436,100 L436,164 L444,164" fill="none" stroke="#2f6fdf" stroke-width="1.6"/><path d="M474,100 L482,100 L482,164 L474,164" fill="none" stroke="#2f6fdf" stroke-width="1.6"/><text x="459.0" y="125" font-size="17" fill="#2f6fdf" text-anchor="middle" font-weight="normal">1</text><text x="459.0" y="153" font-size="17" fill="#2f6fdf" text-anchor="middle" font-weight="normal">1</text>
+<text x="502" y="138" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="normal">+  2 ×</text>
+<path d="M566,100 L558,100 L558,164 L566,164" fill="none" stroke="#e07a2f" stroke-width="1.6"/><path d="M596,100 L604,100 L604,164 L596,164" fill="none" stroke="#e07a2f" stroke-width="1.6"/><text x="581.0" y="125" font-size="17" fill="#e07a2f" text-anchor="middle" font-weight="normal">1</text><text x="581.0" y="153" font-size="17" fill="#e07a2f" text-anchor="middle" font-weight="normal">3</text>
+<text x="622" y="138" font-size="17" fill="#2b2b2b" text-anchor="start" font-weight="normal">=</text>
+<path d="M652,100 L644,100 L644,164 L652,164" fill="none" stroke="#2b2b2b" stroke-width="1.6"/><path d="M682,100 L690,100 L690,164 L682,164" fill="none" stroke="#2b2b2b" stroke-width="1.6"/><text x="667.0" y="125" font-size="17" fill="#2b2b2b" text-anchor="middle" font-weight="normal">5</text><text x="667.0" y="153" font-size="17" fill="#2b2b2b" text-anchor="middle" font-weight="normal">9</text>
+<text x="459" y="192" font-size="12" fill="#2f6fdf" text-anchor="middle" font-weight="normal">1 gimbap</text>
+<text x="581" y="192" font-size="12" fill="#e07a2f" text-anchor="middle" font-weight="normal">1 omurice</text>
+<text x="667" y="192" font-size="12" fill="#777777" text-anchor="middle" font-weight="normal">Rice, Eggs</text>
+<text x="540" y="250" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">Scale what each dish uses</text>
+<text x="540" y="270" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">by the order, then add</text>
+</svg>

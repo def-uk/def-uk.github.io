@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e07a2f"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#777777"/></marker><marker id="sB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="sO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e07a2f"/></marker></defs>
+<rect width="720" height="360" fill="#ffffff"/>
+<line x1="70.0" y1="270.0" x2="70.0" y2="102.0" stroke="#dedede" stroke-width="1" />
+<line x1="70.0" y1="270.0" x2="238.0" y2="270.0" stroke="#dedede" stroke-width="1" />
+<text x="70" y="288" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">0</text>
+<text x="60" y="274" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">0</text>
+<line x1="112.0" y1="270.0" x2="112.0" y2="102.0" stroke="#dedede" stroke-width="1" />
+<line x1="70.0" y1="228.0" x2="238.0" y2="228.0" stroke="#dedede" stroke-width="1" />
+<text x="112" y="288" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">1</text>
+<text x="60" y="232" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">1</text>
+<line x1="154.0" y1="270.0" x2="154.0" y2="102.0" stroke="#dedede" stroke-width="1" />
+<line x1="70.0" y1="186.0" x2="238.0" y2="186.0" stroke="#dedede" stroke-width="1" />
+<text x="154" y="288" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">2</text>
+<text x="60" y="190" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">2</text>
+<line x1="196.0" y1="270.0" x2="196.0" y2="102.0" stroke="#dedede" stroke-width="1" />
+<line x1="70.0" y1="144.0" x2="238.0" y2="144.0" stroke="#dedede" stroke-width="1" />
+<text x="196" y="288" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">3</text>
+<text x="60" y="148" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">3</text>
+<line x1="238.0" y1="270.0" x2="238.0" y2="102.0" stroke="#dedede" stroke-width="1" />
+<line x1="70.0" y1="102.0" x2="238.0" y2="102.0" stroke="#dedede" stroke-width="1" />
+<text x="238" y="288" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">4</text>
+<text x="60" y="106" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">4</text>
+<line x1="70.0" y1="270.0" x2="252.0" y2="270.0" stroke="#777777" stroke-width="1.2" />
+<line x1="70.0" y1="270.0" x2="70.0" y2="88.0" stroke="#777777" stroke-width="1.2" />
+<text x="154.0" y="310" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">Gimbap (rolls)</text>
+<text x="36" y="186" font-size="13" fill="#777777" text-anchor="middle" transform="rotate(-90 36 186)">Omurice</text>
+<line x1="70.0" y1="270.0" x2="112.0" y2="270.0" stroke="#2f6fdf" stroke-width="3" marker-end="url(#aB)"/>
+<line x1="70.0" y1="270.0" x2="70.0" y2="228.0" stroke="#e07a2f" stroke-width="3" marker-end="url(#aO)"/>
+<circle cx="196" cy="186" r="5" fill="#2b2b2b"/>
+<text x="205" y="178" font-size="13" fill="#2b2b2b" text-anchor="start" font-weight="normal">(3, 2)</text>
+<text x="154" y="24" font-size="15" fill="#2b2b2b" text-anchor="middle" font-weight="bold">Order plane</text>
+<line x1="268.0" y1="170.0" x2="338.0" y2="170.0" stroke="#777777" stroke-width="1.5" marker-end="url(#aK)"/>
+<text x="303" y="158" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">Recipe table</text>
+<line x1="420.0" y1="300.0" x2="420.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="439.0" y1="300.0" x2="439.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="458.0" y1="300.0" x2="458.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="477.0" y1="300.0" x2="477.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="496.0" y1="300.0" x2="496.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="515.0" y1="300.0" x2="515.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="534.0" y1="300.0" x2="534.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="553.0" y1="300.0" x2="553.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="300.0" x2="553.0" y2="300.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="281.0" x2="553.0" y2="281.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="262.0" x2="553.0" y2="262.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="243.0" x2="553.0" y2="243.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="224.0" x2="553.0" y2="224.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="205.0" x2="553.0" y2="205.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="186.0" x2="553.0" y2="186.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="167.0" x2="553.0" y2="167.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="148.0" x2="553.0" y2="148.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="129.0" x2="553.0" y2="129.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="110.0" x2="553.0" y2="110.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="91.0" x2="553.0" y2="91.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="72.0" x2="553.0" y2="72.0" stroke="#f0f0f0" stroke-width="1" />
+<line x1="420.0" y1="53.0" x2="553.0" y2="53.0" stroke="#f0f0f0" stroke-width="1" />
+<text x="420" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">0</text>
+<text x="439" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">1</text>
+<text x="458" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">2</text>
+<text x="477" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">3</text>
+<text x="496" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">4</text>
+<text x="515" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">5</text>
+<text x="534" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">6</text>
+<text x="553" y="318" font-size="11" fill="#777777" text-anchor="middle" font-weight="normal">7</text>
+<text x="410" y="304" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">0</text>
+<text x="410" y="266" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">2</text>
+<text x="410" y="228" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">4</text>
+<text x="410" y="190" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">6</text>
+<text x="410" y="152" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">8</text>
+<text x="410" y="114" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">10</text>
+<text x="410" y="76" font-size="11" fill="#777777" text-anchor="end" font-weight="normal">12</text>
+<line x1="420.0" y1="300.0" x2="477.0" y2="129.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="420.0" y1="300.0" x2="477.0" y2="243.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="439.0" y1="281.0" x2="496.0" y2="110.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="439.0" y1="243.0" x2="496.0" y2="186.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="458.0" y1="262.0" x2="515.0" y2="91.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="458.0" y1="186.0" x2="515.0" y2="129.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="477.0" y1="243.0" x2="534.0" y2="72.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="477.0" y1="129.0" x2="534.0" y2="72.0" stroke="#b9c9ee" stroke-width="1.2" />
+<line x1="420.0" y1="300.0" x2="567.0" y2="300.0" stroke="#777777" stroke-width="1.2" />
+<line x1="420.0" y1="300.0" x2="420.0" y2="43.0" stroke="#777777" stroke-width="1.2" />
+<text x="486.5" y="340" font-size="13" fill="#777777" text-anchor="middle" font-weight="normal">Rice (bowls)</text>
+<text x="386" y="176.5" font-size="13" fill="#777777" text-anchor="middle" transform="rotate(-90 386 176.5)">Eggs</text>
+<line x1="420.0" y1="300.0" x2="439.0" y2="281.0" stroke="#2f6fdf" stroke-width="3" marker-end="url(#sB)"/>
+<line x1="420.0" y1="300.0" x2="439.0" y2="243.0" stroke="#e07a2f" stroke-width="3" marker-end="url(#sO)"/>
+<circle cx="515" cy="129" r="5" fill="#2b2b2b"/>
+<text x="524" y="133" font-size="13" fill="#2b2b2b" text-anchor="start" font-weight="normal">(5, 9)</text>
+<text x="486.5" y="24" font-size="15" fill="#2b2b2b" text-anchor="middle" font-weight="bold">Ingredient plane</text>
+<line x1="560.0" y1="120.0" x2="586.0" y2="120.0" stroke="#2f6fdf" stroke-width="3" />
+<text x="594" y="125" font-size="12" fill="#2f6fdf" text-anchor="start" font-weight="normal">1 gimbap → (1, 1)</text>
+<line x1="560.0" y1="146.0" x2="586.0" y2="146.0" stroke="#e07a2f" stroke-width="3" />
+<text x="594" y="151" font-size="12" fill="#e07a2f" text-anchor="start" font-weight="normal">Omurice → (1, 3)</text>
+<text x="560" y="182" font-size="12" fill="#777777" text-anchor="start" font-weight="normal">Even when tilted, grid lines</text>
+<text x="560" y="200" font-size="12" fill="#777777" text-anchor="start" font-weight="normal">stay straight, parallel, even</text>
+<line x1="112" y1="270" x2="196" y2="270" stroke="#2f6fdf" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="196" y1="270" x2="196" y2="186" stroke="#e07a2f" stroke-width="2.6" stroke-dasharray="6 4"/>
+<circle cx="154" cy="270" r="3.2" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.8"/>
+<circle cx="196" cy="270" r="3.2" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.8"/>
+<circle cx="196" cy="228" r="3.2" fill="#ffffff" stroke="#e07a2f" stroke-width="1.8"/>
+<polyline points="439,281 458,262 477,243" fill="none" stroke="#2f6fdf" stroke-width="2.6" stroke-dasharray="6 4"/>
+<polyline points="477,243 496,186 515,129" fill="none" stroke="#e07a2f" stroke-width="2.6" stroke-dasharray="6 4"/>
+<circle cx="439" cy="281" r="3.2" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.8"/>
+<circle cx="458" cy="262" r="3.2" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.8"/>
+<circle cx="477" cy="243" r="3.2" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.8"/>
+<circle cx="496" cy="186" r="3.2" fill="#ffffff" stroke="#e07a2f" stroke-width="1.8"/>
+<circle cx="196" cy="186" r="5" fill="#2b2b2b"/>
+<circle cx="515" cy="129" r="5" fill="#2b2b2b"/>
+<text x="560" y="236" font-size="12" fill="#2b2b2b">Path to (3, 2)</text>
+<text x="560" y="254" font-size="12"><tspan fill="#2f6fdf">blue ×3</tspan><tspan fill="#777777" dx="5">→</tspan><tspan fill="#e07a2f" dx="5">orange ×2</tspan></text>
+</svg>
