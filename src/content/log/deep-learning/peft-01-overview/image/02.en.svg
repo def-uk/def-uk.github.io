@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 580" width="860" height="580" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" fill="#37352F">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9B9A97"/>
+    </marker>
+  </defs>
+  <rect width="860" height="580" fill="#FFFFFF"/>
+  <g stroke-width="1.5">
+    <rect x="150" y="24" width="32" height="32" rx="6" fill="#FDE7D6" stroke="#D9822B"/>
+    <rect x="188" y="24" width="32" height="32" rx="6" fill="#FDE7D6" stroke="#D9822B"/>
+    <rect x="226" y="24" width="32" height="32" rx="6" fill="#FDE7D6" stroke="#D9822B"/>
+    <rect x="276" y="24" width="32" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="314" y="24" width="32" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="352" y="24" width="32" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="390" y="24" width="32" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="428" y="24" width="32" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+  </g>
+  <g font-size="12" text-anchor="middle">
+    <text x="166" y="45">P</text><text x="204" y="45">P</text><text x="242" y="45">P</text>
+    <text x="368" y="74" fill="#787774">Input sentence tokens</text>
+  </g>
+  <line x1="310" y1="80" x2="310" y2="98" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="110" y="102" width="410" height="386" rx="12" fill="none" stroke="#C7C6C2" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="124" y="124" font-size="13" fill="#787774">One Transformer layer (repeated 12 times in BERT-base)</text>
+  <g stroke-width="1.5">
+    <rect x="140" y="138" width="64" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="210" y="138" width="44" height="32" rx="6" fill="#ECE3F7" stroke="#7C5CBF"/>
+    <rect x="280" y="138" width="64" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="370" y="138" width="64" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="440" y="138" width="44" height="32" rx="6" fill="#ECE3F7" stroke="#7C5CBF"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="172" y="159">W<tspan font-size="11" dy="3">q</tspan></text>
+    <text x="232" y="159" font-size="12">+BA</text>
+    <text x="312" y="159">W<tspan font-size="11" dy="3">k</tspan></text>
+    <text x="402" y="159">W<tspan font-size="11" dy="3">v</tspan></text>
+    <text x="462" y="159" font-size="12">+BA</text>
+  </g>
+  <g stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="172" y1="172" x2="172" y2="194"/>
+    <line x1="316" y1="172" x2="316" y2="194"/>
+    <line x1="406" y1="172" x2="406" y2="194"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="140" y="198" width="64" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="260" y="198" width="24" height="32" rx="5" fill="#DCEBFB" stroke="#3B7DD8"/>
+    <rect x="288" y="198" width="56" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+    <rect x="350" y="198" width="24" height="32" rx="5" fill="#DCEBFB" stroke="#3B7DD8"/>
+    <rect x="378" y="198" width="56" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="172" y="219">Query</text>
+    <text x="316" y="219">Key</text>
+    <text x="406" y="219">Value</text>
+  </g>
+  <g stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="172" y1="232" x2="172" y2="250"/>
+    <line x1="316" y1="232" x2="316" y2="250"/>
+    <line x1="406" y1="232" x2="406" y2="250"/>
+  </g>
+  <rect x="140" y="254" width="330" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+  <text x="305" y="276" text-anchor="middle">Attention (score, turn into ratios, mix)</text>
+  <line x1="305" y1="290" x2="305" y2="304" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="245" y="308" width="120" height="30" rx="6" fill="#DFF2E3" stroke="#3C9A5F" stroke-width="1.5"/>
+  <text x="305" y="328" text-anchor="middle">Adapter</text>
+  <line x1="305" y1="340" x2="305" y2="358" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="245" y="362" width="120" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+  <text x="305" y="384" text-anchor="middle">FFN</text>
+  <line x1="305" y1="398" x2="305" y2="412" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="245" y="416" width="120" height="30" rx="6" fill="#DFF2E3" stroke="#3C9A5F" stroke-width="1.5"/>
+  <text x="305" y="436" text-anchor="middle">Adapter</text>
+  <text x="124" y="474" font-size="12" fill="#787774">Attention and FFN are each followed by a residual connection and LayerNorm</text>
+
+  <line x1="305" y1="490" x2="305" y2="514" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+  <rect x="245" y="518" width="120" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+  <text x="305" y="539" text-anchor="middle">Next layer</text>
+  <g stroke-width="1.2" stroke-dasharray="3 4" fill="none">
+    <line x1="262" y1="40" x2="540" y2="40" stroke="#D9822B"/>
+    <line x1="486" y1="154" x2="540" y2="154" stroke="#7C5CBF"/>
+    <line x1="436" y1="214" x2="540" y2="214" stroke="#3B7DD8"/>
+    <polyline points="367,323 540,323" stroke="#3C9A5F"/>
+    <polyline points="367,431 470,431 470,330 540,330" stroke="#3C9A5F"/>
+  </g>
+  <g>
+    <text x="548" y="36" font-weight="700" fill="#B3621C">Prompt Tuning</text>
+    <text x="548" y="55" font-size="13">Adds vectors only at the very front of the input</text>
+    <text x="548" y="150" font-weight="700" fill="#6343A8">LoRA</text>
+    <text x="548" y="169" font-size="13">Adds the change on a side path</text>
+    <text x="548" y="210" font-weight="700" fill="#2C66B8">Prefix Tuning</text>
+    <text x="548" y="229" font-size="13">Attaches in front of Key and Value in every layer</text>
+    <text x="548" y="322" font-weight="700" fill="#2E7A4A">Adapter</text>
+    <text x="548" y="341" font-size="13">Inserted after Attention and FFN</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" fill="#37352F">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9B9A97"/></marker></defs>
+<rect width="760" height="440" fill="#FFFFFF"/>
+<text x="120" y="34" text-anchor="middle" font-weight="700">전체 파인튜닝</text>
+<rect x="70" y="52" width="100" height="28" rx="6" fill="#FFFFFF" stroke="#C7C6C2" stroke-width="1.2" stroke-dasharray="4 3"/><text x="120" y="71" text-anchor="middle" font-size="12" fill="#787774">입력</text>
+<line x1="120" y1="82" x2="120" y2="96" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="50" y="100" width="140" height="34" rx="6" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="120" y="122" text-anchor="middle" font-size="13">층 1</text>
+<line x1="120" y1="136" x2="120" y2="146" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="50" y="150" width="140" height="34" rx="6" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="120" y="172" text-anchor="middle" font-size="13">층 2</text>
+<text x="120" y="212" text-anchor="middle" font-size="16" fill="#9B9A97">⋮</text>
+<rect x="50" y="230" width="140" height="34" rx="6" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="120" y="252" text-anchor="middle" font-size="13">층 12</text>
+<line x1="120" y1="266" x2="120" y2="286" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="50" y="290" width="140" height="34" rx="6" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="120" y="312" text-anchor="middle" font-size="13">분류 헤드</text>
+<text x="120" y="352" text-anchor="middle" font-size="12.5">모든 가중치를 학습한다</text><text x="120" y="372" text-anchor="middle" font-size="12.5" fill="#787774">7B 기준 약 112GB</text>
+<text x="365" y="34" text-anchor="middle" font-weight="700">부분 동결</text>
+<rect x="315" y="52" width="100" height="28" rx="6" fill="#FFFFFF" stroke="#C7C6C2" stroke-width="1.2" stroke-dasharray="4 3"/><text x="365" y="71" text-anchor="middle" font-size="12" fill="#787774">입력</text>
+<line x1="365" y1="82" x2="365" y2="96" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="295" y="100" width="140" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/><text x="365" y="122" text-anchor="middle" font-size="13">층 1</text>
+<line x1="365" y1="136" x2="365" y2="146" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="295" y="150" width="140" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/><text x="365" y="172" text-anchor="middle" font-size="13">층 2</text>
+<text x="365" y="212" text-anchor="middle" font-size="16" fill="#9B9A97">⋮</text>
+<rect x="295" y="230" width="140" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/><text x="365" y="252" text-anchor="middle" font-size="13">층 12</text>
+<line x1="365" y1="266" x2="365" y2="286" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="295" y="290" width="140" height="34" rx="6" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="365" y="312" text-anchor="middle" font-size="13">분류 헤드</text>
+<text x="365" y="352" text-anchor="middle" font-size="12.5">헤드만 학습한다</text><text x="365" y="372" text-anchor="middle" font-size="12.5" fill="#787774">앞쪽 층은 못 고친다</text>
+<text x="610" y="34" text-anchor="middle" font-weight="700">PEFT</text>
+<rect x="560" y="52" width="100" height="28" rx="6" fill="#FFFFFF" stroke="#C7C6C2" stroke-width="1.2" stroke-dasharray="4 3"/><text x="610" y="71" text-anchor="middle" font-size="12" fill="#787774">입력</text>
+<line x1="610" y1="82" x2="610" y2="96" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="540" y="100" width="140" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/><text x="610" y="122" text-anchor="middle" font-size="13">층 1</text>
+<rect x="670" y="108" width="30" height="18" rx="4" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/>
+<line x1="610" y1="136" x2="610" y2="146" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="540" y="150" width="140" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/><text x="610" y="172" text-anchor="middle" font-size="13">층 2</text>
+<rect x="670" y="158" width="30" height="18" rx="4" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/>
+<text x="610" y="212" text-anchor="middle" font-size="16" fill="#9B9A97">⋮</text>
+<rect x="540" y="230" width="140" height="34" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/><text x="610" y="252" text-anchor="middle" font-size="13">층 12</text>
+<rect x="670" y="238" width="30" height="18" rx="4" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/>
+<line x1="610" y1="266" x2="610" y2="286" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="540" y="290" width="140" height="34" rx="6" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="610" y="312" text-anchor="middle" font-size="13">분류 헤드</text>
+<text x="610" y="352" text-anchor="middle" font-size="12.5">작은 모듈과 헤드만 학습한다</text><text x="610" y="372" text-anchor="middle" font-size="12.5" fill="#787774">7B, 1% 학습 기준 약 15GB</text>
+<rect x="200" y="400" width="18" height="14" rx="3" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="226" y="412" font-size="12.5">학습한다</text>
+<rect x="330" y="400" width="18" height="14" rx="3" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/><text x="356" y="412" font-size="12.5">동결한다</text>
+<rect x="460" y="402" width="18" height="11" rx="2" fill="#FBE7C6" stroke="#C98A1B" stroke-width="1.5"/><text x="486" y="412" font-size="12.5">= 작은 모듈</text>
+</svg>

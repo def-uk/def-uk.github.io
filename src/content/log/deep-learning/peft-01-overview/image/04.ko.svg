@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" fill="#37352F"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9B9A97"/></marker></defs><rect width="760" height="340" fill="#FFFFFF"/>
+<text x="20" y="30" font-weight="700">학습할 때</text>
+<rect x="20" y="118" width="56" height="40" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="48" y="143" text-anchor="middle">x</text>
+<line x1="78" y1="138" x2="116" y2="138" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="120" y="70" width="120" height="120" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="180" y="126" text-anchor="middle" font-size="18">W</text>
+<text x="180" y="146" text-anchor="middle" font-size="11" fill="#787774">768 × 768, 동결</text>
+<line x1="242" y1="130" x2="292" y2="130" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M48,160 L48,262 L104,262" fill="none" stroke="#7C5CBF" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="108" y="252" width="120" height="20" rx="4" fill="#ECE3F7" stroke="#7C5CBF" stroke-width="1.5"/>
+<text x="168" y="290" text-anchor="middle" font-size="12">A (8 × 768)</text>
+<line x1="230" y1="262" x2="248" y2="262" stroke="#7C5CBF" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="252" y="222" width="20" height="80" rx="4" fill="#ECE3F7" stroke="#7C5CBF" stroke-width="1.5"/>
+<text x="262" y="318" text-anchor="middle" font-size="12">B (768 × 8)</text>
+<path d="M274,262 L310,262 L310,150" fill="none" stroke="#7C5CBF" stroke-width="1.5" marker-end="url(#ar)"/>
+<circle cx="310" cy="132" r="16" fill="#FFFFFF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="310" y="138" text-anchor="middle" font-size="18">+</text>
+<text x="292" y="216" font-size="11" fill="#6343A8" text-anchor="end">옆길</text>
+<line x1="326" y1="132" x2="348" y2="132" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="352" y="137" font-size="13">Wx + BAx</text>
+<text x="20" y="50" font-size="12" fill="#787774">B는 0에서 시작해서 처음엔 BAx = 0, 원래 모델과 같다</text>
+<line x1="440" y1="20" x2="440" y2="320" stroke="#E3E2DE" stroke-width="1.5"/>
+<text x="470" y="30" font-weight="700">학습이 끝나면 합친다</text>
+<rect x="470" y="80" width="80" height="80" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="510" y="125" text-anchor="middle" font-size="16">W</text>
+<text x="565" y="126" text-anchor="middle" font-size="18">+</text>
+<rect x="582" y="92" width="56" height="56" rx="6" fill="#ECE3F7" stroke="#7C5CBF" stroke-width="1.5"/>
+<text x="610" y="125" text-anchor="middle" font-size="14">BA</text>
+<text x="655" y="126" text-anchor="middle" font-size="18">=</text>
+<rect x="670" y="80" width="80" height="80" rx="6" fill="#F3EEF9" stroke="#7C5CBF" stroke-width="1.5"/>
+<text x="710" y="125" text-anchor="middle" font-size="16">W′</text>
+<text x="470" y="196" font-size="12.5">W′는 W와 크기가 같아서</text>
+<text x="470" y="216" font-size="12.5">추론 속도가 원래 모델과 똑같다</text>
+<text x="470" y="252" font-size="12.5" fill="#787774">합치지 않고 두면 기본 모델 하나에</text>
+<text x="470" y="272" font-size="12.5" fill="#787774">태스크별 A, B만 바꿔 끼울 수 있다</text>
+<text x="470" y="312" font-size="12.5" fill="#6343A8">학습하는 건 A, B 12,288개 (W의 2.08%)</text>
+</svg>

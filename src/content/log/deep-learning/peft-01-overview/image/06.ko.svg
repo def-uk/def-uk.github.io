@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" fill="#37352F"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9B9A97"/></marker></defs><rect width="760" height="380" fill="#FFFFFF"/>
+<text x="20" y="28" font-size="13" fill="#787774">Attention 층 하나 안</text>
+<text x="20" y="66" >Query</text>
+<g stroke-width="1.5">
+<rect x="260" y="46" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+<rect x="300" y="46" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+<rect x="340" y="46" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+</g>
+<text x="20" y="146">Key</text>
+<g stroke-width="1.5">
+<rect x="180" y="126" width="32" height="30" rx="5" fill="#DCEBFB" stroke="#3B7DD8"/>
+<rect x="220" y="126" width="32" height="30" rx="5" fill="#DCEBFB" stroke="#3B7DD8"/>
+<rect x="260" y="126" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+<rect x="300" y="126" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+<rect x="340" y="126" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+</g>
+<text x="20" y="216">Value</text>
+<g stroke-width="1.5">
+<rect x="180" y="196" width="32" height="30" rx="5" fill="#DCEBFB" stroke="#3B7DD8"/>
+<rect x="220" y="196" width="32" height="30" rx="5" fill="#DCEBFB" stroke="#3B7DD8"/>
+<rect x="260" y="196" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+<rect x="300" y="196" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+<rect x="340" y="196" width="32" height="30" rx="5" fill="#F1F1EF" stroke="#9B9A97"/>
+</g>
+<g font-size="11" text-anchor="middle" fill="#2C66B8"><text x="196" y="146">Kp</text><text x="236" y="146">Kp</text><text x="196" y="216">Vp</text><text x="236" y="216">Vp</text></g>
+<g font-size="11" text-anchor="middle"><text x="276" y="66">이</text><text x="316" y="66">영화</text><text x="356" y="66">최고</text></g>
+<g stroke="#9B9A97" stroke-width="1" fill="none">
+<line x1="316" y1="78" x2="196" y2="124"/><line x1="316" y1="78" x2="236" y2="124"/><line x1="316" y1="78" x2="276" y2="124"/><line x1="316" y1="78" x2="316" y2="124"/><line x1="316" y1="78" x2="356" y2="124"/>
+</g>
+<text x="20" y="104" font-size="12" fill="#787774">Query는 진짜 토큰에서만 나온다</text>
+<line x1="276" y1="232" x2="276" y2="262" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="284" y="252" font-size="11" fill="#787774">비율대로 Value를 섞는다</text>
+<rect x="196" y="266" width="160" height="32" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="276" y="287" text-anchor="middle" font-size="12.5">진짜 토큰 3개의 출력</text>
+<g stroke-width="1.2" stroke-dasharray="3 4" fill="none" stroke="#3B7DD8">
+<line x1="374" y1="141" x2="420" y2="141"/><line x1="374" y1="211" x2="420" y2="211"/>
+</g>
+<text x="428" y="137" font-weight="700" fill="#2C66B8">Kp</text>
+<text x="458" y="137" font-size="12.5">'얼마나 볼지'에 끼어든다</text>
+<text x="428" y="207" font-weight="700" fill="#2C66B8">Vp</text>
+<text x="458" y="207" font-size="12.5">'보면 무엇을 가져갈지'에 끼어든다</text>
+<text x="428" y="66" font-size="12.5" fill="#787774">프리픽스 자리엔 Query가 없어서</text>
+<text x="428" y="85" font-size="12.5" fill="#787774">출력도 나오지 않는다</text>
+<text x="20" y="336" font-size="13" fill="#2C66B8">이걸 12층 모두에서, 층마다 다른 Kp·Vp로 반복한다</text>
+<rect x="428" y="250" width="312" height="110" rx="10" fill="#FAFAF9" stroke="#E3E2DE" stroke-width="1.2"/>
+<text x="444" y="274" font-size="12.5" font-weight="700">학습할 때만 (논문 방식)</text>
+<rect x="444" y="288" width="44" height="30" rx="5" fill="#DCEBFB" stroke="#3B7DD8" stroke-width="1.5"/>
+<text x="466" y="308" text-anchor="middle" font-size="12">P′</text>
+<line x1="490" y1="303" x2="512" y2="303" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="516" y="288" width="60" height="30" rx="5" fill="#DCEBFB" stroke="#3B7DD8" stroke-width="1.5"/>
+<text x="546" y="308" text-anchor="middle" font-size="12">MLP</text>
+<line x1="578" y1="303" x2="600" y2="303" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="606" y="308" font-size="12">층마다 Kp, Vp</text>
+<text x="444" y="346" font-size="12" fill="#787774">끝나면 MLP는 버리고 Kp, Vp만 저장한다</text>
+</svg>

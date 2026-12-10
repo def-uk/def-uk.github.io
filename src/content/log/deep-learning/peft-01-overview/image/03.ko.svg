@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" font-size="14" fill="#37352F"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9B9A97"/></marker></defs><rect width="760" height="300" fill="#FFFFFF"/>
+<rect x="20" y="120" width="120" height="44" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="80" y="140" text-anchor="middle">h</text>
+<text x="80" y="157" text-anchor="middle" font-size="11" fill="#787774">토큰마다 768</text>
+<line x1="142" y1="142" x2="166" y2="142" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<polygon points="170,100 260,125 260,159 170,184" fill="#DFF2E3" stroke="#3C9A5F" stroke-width="1.5"/>
+<text x="212" y="140" text-anchor="middle" font-size="12">줄이기</text>
+<text x="212" y="156" text-anchor="middle" font-size="11">768→64</text>
+<line x1="260" y1="142" x2="273" y2="142" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="276" y="126" width="58" height="32" rx="6" fill="#DFF2E3" stroke="#3C9A5F" stroke-width="1.5"/>
+<text x="305" y="147" text-anchor="middle" font-size="12">ReLU</text>
+<line x1="334" y1="142" x2="347" y2="142" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<polygon points="350,125 440,100 440,184 350,159" fill="#DFF2E3" stroke="#3C9A5F" stroke-width="1.5"/>
+<text x="398" y="140" text-anchor="middle" font-size="12">늘리기</text>
+<text x="398" y="156" text-anchor="middle" font-size="11">64→768</text>
+<line x1="442" y1="142" x2="470" y2="142" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<circle cx="490" cy="142" r="17" fill="#FFFFFF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="490" y="148" text-anchor="middle" font-size="18">+</text>
+<path d="M80,120 L80,62 L490,62 L490,121" fill="none" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="285" y="54" text-anchor="middle" font-size="12" fill="#787774">원래 값 h는 그대로 지나간다 (잔차 연결)</text>
+<line x1="507" y1="142" x2="536" y2="142" stroke="#9B9A97" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="540" y="120" width="120" height="44" rx="6" fill="#F1F1EF" stroke="#9B9A97" stroke-width="1.5"/>
+<text x="600" y="147" text-anchor="middle">다음 단계로</text>
+<path d="M170,196 L170,204 L440,204 L440,196" fill="none" stroke="#3C9A5F" stroke-width="1.2"/>
+<text x="305" y="224" text-anchor="middle" font-size="13" fill="#2E7A4A">학습하는 건 이 병목뿐이다. 64를 키우면 학습량도 늘어난다</text>
+<text x="20" y="262" font-size="12.5" fill="#787774">처음엔 늘리기 쪽을 0 근처로 둬서 거의 아무것도 안 더한다. 그래서 학습 전엔 원래 모델과 같다.</text>
+<text x="20" y="284" font-size="12.5" fill="#787774">가운데 ReLU 때문에 원래 가중치에 합칠 수 없어서, 추론할 때마다 이 단계를 지나야 한다.</text>
+</svg>
